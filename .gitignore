@@ -1,0 +1,14 @@
+.clasp.json
+.clasprc.json
+.env*
+node_modules/
+*.xlsx
+*.csv
+*.log
+*.zip
+*.ics
+*.pem
+credentials*.json
+token*.json
+.DS_Store
+Thumbs.db
